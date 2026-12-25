@@ -1,6 +1,6 @@
 {
   "schemaVersion": "public-price-observation-v1",
-  "generatedAt": "2026-12-24T07:59:59.582Z",
+  "generatedAt": "2026-12-25T08:17:47.455Z",
   "scope": "Public advertised source claims only; not checkout totals, independent product verification or a cheapest-price ranking.",
   "automaticComparison": false,
   "humanReviewRequired": true,
@@ -10,7 +10,7 @@
       "sourceName": "GPTPro20x",
       "requestedUrl": "https://gptpro20x.com/chatgpt/",
       "sourceUrl": "https://gptpro20x.com/chatgpt/",
-      "observedAt": "2026-12-24T07:59:53.752Z",
+      "observedAt": "2026-12-25T08:17:44.269Z",
       "httpStatus": 200,
       "bodyBytes": 72814,
       "bodySha256": "bee63b50ce2620c1de9b168615e7640737420901d3d16dcf99249c2d97bb9835",
@@ -31,26 +31,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/chatgpt/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -79,26 +79,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/chatgpt/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -127,26 +127,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/chatgpt/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -175,26 +175,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/chatgpt/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -223,26 +223,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/chatgpt/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -271,26 +271,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro20x.com/codex/",
           "sourceUrl": "https://gptpro20x.com/chatgpt/",
-          "observedAt": "2026-12-24T07:59:53.752Z",
+          "observedAt": "2026-12-25T08:17:44.269Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro20x.com/chatgpt/",
-            "observedAt": "2026-12-24T07:59:53.752Z"
+            "observedAt": "2026-12-25T08:17:44.269Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -316,10 +316,10 @@
       "sourceName": "GPTPro5x",
       "requestedUrl": "https://gptpro5x.com/",
       "sourceUrl": "https://gptpro5x.com/",
-      "observedAt": "2026-12-24T07:59:54.100Z",
+      "observedAt": "2026-12-25T08:17:44.416Z",
       "httpStatus": 200,
-      "bodyBytes": 232066,
-      "bodySha256": "571bdace845a7e0b81ed81cc4be1de8bfd413ddb3224770b271604f936742a1f",
+      "bodyBytes": 232264,
+      "bodySha256": "ce791671d8939afd566cf6e3e91d55b90bdb8ec197600bfa63144e299df7d1cf",
       "redirects": [],
       "offers": [
         {
@@ -337,26 +337,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/plus",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -385,26 +385,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/pro-5x",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -433,26 +433,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/pro-20x",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -481,26 +481,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/plus",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -529,26 +529,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/pro-5x",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -577,26 +577,26 @@
           "availabilityClaim": "unknown",
           "productUrl": "https://gptpro5x.com/pro-20x",
           "sourceUrl": "https://gptpro5x.com/",
-          "observedAt": "2026-12-24T07:59:54.100Z",
+          "observedAt": "2026-12-25T08:17:44.416Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://gptpro5x.com/",
-            "observedAt": "2026-12-24T07:59:54.100Z"
+            "observedAt": "2026-12-25T08:17:44.416Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -620,7 +620,7 @@
       "sourceName": "GPTCZ",
       "requestedUrl": "https://gptcz.pro/plus",
       "sourceUrl": "https://gptcz.pro/plus",
-      "observedAt": "2026-12-24T07:59:55.444Z",
+      "observedAt": "2026-12-25T08:17:45.479Z",
       "httpStatus": 200,
       "bodyBytes": 36921,
       "bodySha256": "9755d537c8237c3f87117b10c77003555db422042076a056db79b78f7ee9f252",
@@ -635,7 +635,7 @@
       "sourceName": "AIchongzhi",
       "requestedUrl": "https://aichongzhi.org/chatgpt/",
       "sourceUrl": "https://aichongzhi.org/chatgpt/",
-      "observedAt": "2026-12-24T07:59:55.783Z",
+      "observedAt": "2026-12-25T08:17:45.673Z",
       "httpStatus": 200,
       "bodyBytes": 47867,
       "bodySha256": "4730a5e492fc9067186a470ab2e9a02b787464bd6e3281a65b8a3f82d1ade6a6",
@@ -656,26 +656,26 @@
           "availabilityClaim": "unknown",
           "productUrl": null,
           "sourceUrl": "https://aichongzhi.org/chatgpt/",
-          "observedAt": "2026-12-24T07:59:55.783Z",
+          "observedAt": "2026-12-25T08:17:45.673Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -704,26 +704,26 @@
           "availabilityClaim": "unknown",
           "productUrl": null,
           "sourceUrl": "https://aichongzhi.org/chatgpt/",
-          "observedAt": "2026-12-24T07:59:55.783Z",
+          "observedAt": "2026-12-25T08:17:45.673Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -752,26 +752,26 @@
           "availabilityClaim": "unknown",
           "productUrl": null,
           "sourceUrl": "https://aichongzhi.org/chatgpt/",
-          "observedAt": "2026-12-24T07:59:55.783Z",
+          "observedAt": "2026-12-25T08:17:45.673Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://aichongzhi.org/chatgpt/",
-            "observedAt": "2026-12-24T07:59:55.783Z"
+            "observedAt": "2026-12-25T08:17:45.673Z"
           },
           "evidence": {
             "method": "html-product-card",
@@ -795,10 +795,10 @@
       "sourceName": "GETGPT Pro",
       "requestedUrl": "https://getgpt.pro/plus-price",
       "sourceUrl": "https://getgpt.pro/price",
-      "observedAt": "2026-12-24T07:59:55.952Z",
+      "observedAt": "2026-12-25T08:17:45.801Z",
       "httpStatus": 200,
-      "bodyBytes": 133017,
-      "bodySha256": "36319458afd65a8144b798e8d358f13ea47023332a6d317d179dcc33b9e40afd",
+      "bodyBytes": 133039,
+      "bodySha256": "cf32bd958b9f62d18e32d74d1763d515531ca1c5751dccfbde51a3f4c75e47ba",
       "redirects": [
         {
           "from": "https://getgpt.pro/plus-price",
@@ -816,10 +816,10 @@
       "sourceName": "PayForChat",
       "requestedUrl": "https://www.payforchat.com/",
       "sourceUrl": "https://www.payforchat.com/",
-      "observedAt": "2026-12-24T07:59:57.164Z",
+      "observedAt": "2026-12-25T08:17:46.051Z",
       "httpStatus": 200,
       "bodyBytes": 273850,
-      "bodySha256": "9d5d429c7db300933fc44633e420212225d2098df4434f13255c22cdf7bb87b7",
+      "bodySha256": "cc84bfc17c5a7d2ac8764258e051223bf6f402662e1bf8feeb6d36c8b2a9c4d5",
       "redirects": [],
       "offers": [],
       "warnings": [],
@@ -831,10 +831,10 @@
       "sourceName": "Nano Banana",
       "requestedUrl": "https://nano-banana.lol/",
       "sourceUrl": "https://payforgpt.com/",
-      "observedAt": "2026-12-24T07:59:57.581Z",
+      "observedAt": "2026-12-25T08:17:46.131Z",
       "httpStatus": 200,
-      "bodyBytes": 483198,
-      "bodySha256": "94afc6f8f709a2ec968c252cdfebc1aac7bc17d63c7dc0ff02a374f7692abd81",
+      "bodyBytes": 260485,
+      "bodySha256": "62ff45c779b31cdda9cf336c1d16788845e89a226889bc01e98f8acc2d204a0a",
       "redirects": [
         {
           "from": "https://nano-banana.lol/",
@@ -858,26 +858,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-go",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:57.581Z",
+          "observedAt": "2026-12-25T08:17:46.131Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -906,26 +906,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-pro-200-monthly",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:57.581Z",
+          "observedAt": "2026-12-25T08:17:46.131Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -954,26 +954,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-pro-100-monthly",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:57.581Z",
+          "observedAt": "2026-12-25T08:17:46.131Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -1002,26 +1002,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-plus",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:57.581Z",
+          "observedAt": "2026-12-25T08:17:46.131Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:57.581Z"
+            "observedAt": "2026-12-25T08:17:46.131Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -1045,10 +1045,10 @@
       "sourceName": "PayForGPT",
       "requestedUrl": "https://payforgpt.com/",
       "sourceUrl": "https://payforgpt.com/",
-      "observedAt": "2026-12-24T07:59:59.063Z",
+      "observedAt": "2026-12-25T08:17:47.110Z",
       "httpStatus": 200,
-      "bodyBytes": 483198,
-      "bodySha256": "b4eacc4041670a76ef437e9ddc766b5f078c7b01561548038d3c24ceddae01cd",
+      "bodyBytes": 260485,
+      "bodySha256": "333d00931ab74a09ff50737306ddc853ec4b7263db072440b5ecf939d8165333",
       "redirects": [],
       "offers": [
         {
@@ -1066,26 +1066,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-go",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:59.063Z",
+          "observedAt": "2026-12-25T08:17:47.110Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -1114,26 +1114,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-pro-200-monthly",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:59.063Z",
+          "observedAt": "2026-12-25T08:17:47.110Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -1162,26 +1162,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-pro-100-monthly",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:59.063Z",
+          "observedAt": "2026-12-25T08:17:47.110Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "evidence": {
             "method": "json-ld-offer",
@@ -1210,26 +1210,26 @@
           "availabilityClaim": "https://schema.org/InStock",
           "productUrl": "https://payforgpt.com/product/chatgpt-plus",
           "sourceUrl": "https://payforgpt.com/",
-          "observedAt": "2026-12-24T07:59:59.063Z",
+          "observedAt": "2026-12-25T08:17:47.110Z",
           "taxStatus": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "simSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "invoiceSupport": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "eligibility": {
             "value": "unknown",
             "sourceUrl": "https://payforgpt.com/",
-            "observedAt": "2026-12-24T07:59:59.063Z"
+            "observedAt": "2026-12-25T08:17:47.110Z"
           },
           "evidence": {
             "method": "json-ld-offer",
